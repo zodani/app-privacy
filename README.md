@@ -1,3 +1,4 @@
 # 앱 개인정보처리방침
 
 - [바른견적](https://zodani.github.io/app-privacy/bareun/)
+- [홈트레이닝](https://zodani.github.io/app-privacy/home-training/)
