@@ -2,3 +2,4 @@
 
 - [바른견적](https://zodani.github.io/app-privacy/bareun/)
 - [홈트레이닝](https://zodani.github.io/app-privacy/home-training/)
+- [말랑 배터리](https://zodani.github.io/app-privacy/emojibattery/)
